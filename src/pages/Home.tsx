@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Compass, Layers, Sparkles, ShieldCheck } from 'lucide-react';
 import { CountUp } from '../components/CountUp';
+import { MEDIA } from '../config/media';
 import {
   CLIENT_NAMES,
   HERO_SLIDES,
@@ -10,6 +11,7 @@ import {
   PROCESS_STEPS,
   PROJECTS,
 } from '../data/siteData';
+
 
 const HERO_CAPTIONS = [
   {
@@ -61,7 +63,7 @@ export const Home: React.FC = () => {
           <div className="lg:col-span-7 min-w-0 reveal">
             <div className="inline-flex items-center gap-3 px-4 py-1.5 rounded-full bg-[#640017]/60 border border-[#EFEFC9]/20 text-xs uppercase tracking-[0.18em] font-bold text-[#EFEFC9]">
               <span className="w-2 h-2 rounded-full bg-[#5A5E27]" />
-              PR · Cultural Architecture · Talent · Brand Systems
+              PR · Build Visibilty· Create Impact
             </div>
 
             <h1 className="font-display mt-6 text-[clamp(36px,4.5vw,68px)] leading-[0.98] tracking-tight font-extrabold text-[#EFEFC9]">
@@ -74,7 +76,7 @@ export const Home: React.FC = () => {
             </h1>
 
             <p className="mt-6 max-w-[580px] text-[#EFEFC9]/80 text-[clamp(16px,1.35vw,20px)] leading-relaxed">
-              8ARCH is an avant-garde brand architecture, public relations, and talent house. We engineer{' '}
+             Ideas deserve visibility. Brands deserve influence. 8ARC is a full-service creative media and marketing agency helping businesses transform ideas into influential brands through strategic storytelling, powerful visuals, and meaningful visibility. We bring creativity and strategy together to help brands communicate their value, connect with their audiences, and stand out in an increasingly competitive world.  {' '}
               <strong className="text-[#EFEFC9] font-semibold">
                 unmistakable cultural presence
               </strong>{' '}
@@ -83,10 +85,10 @@ export const Home: React.FC = () => {
 
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Link to="/contact" className="arch-btn olive">
-                Commission a Project <ArrowUpRight className="w-4 h-4" />
+                Start a Project <ArrowUpRight className="w-4 h-4" />
               </Link>
               <Link to="/services" className="arch-btn outline-light">
-                Explore Disciplines
+                Explore our Work
               </Link>
             </div>
 
@@ -120,7 +122,7 @@ export const Home: React.FC = () => {
               {/* Floating Emblem Badge */}
               <div className="absolute -top-4 right-4 z-20 w-20 h-20 rounded-2xl bg-[#1E1110] border border-[#EFEFC9]/25 p-2 shadow-2xl flex items-center justify-center">
                 <img
-                  src="/8arch-logo-clean.png"
+                  src="https://res.cloudinary.com/viqvinrs/image/upload/v1796140308/8arc_11.jpg"
                   alt="8ARCH Emblem"
                   className="w-full h-full object-contain"
                 />
@@ -131,7 +133,7 @@ export const Home: React.FC = () => {
                 {HERO_SLIDES.map((src, idx) => (
                   <img
                     key={src}
-                    src={src}
+                    src="https://res.cloudinary.com/viqvinrs/image/upload/v1796140306/8arc_22.jpg"
                     alt={HERO_CAPTIONS[idx]?.title || '8ARCH Visual'}
                     className={`absolute inset-0 w-full h-full object-cover transition-all duration-1000 ${
                       idx === activeSlide ? 'opacity-100 scale-100' : 'opacity-0 scale-105'
@@ -217,14 +219,20 @@ export const Home: React.FC = () => {
             <div className="lg:col-span-6 reveal">
               <span className="arch-tag burgundy">01 // The 8ARCH Thesis</span>
               <h2 className="font-display mt-5 text-[clamp(32px,4.6vw,64px)] leading-[0.98] font-extrabold text-[#2F1B1A]">
-                Noise is effortless.{' '}
+                Your brand has something to say.{' '}
                 <span className="font-serif-editorial italic font-semibold text-[#640017]">
-                  Monumentality
+                 Make sure people see it.
                 </span>{' '}
-                is engineered.
+                
               </h2>
               <p className="mt-6 text-[#685952] text-lg leading-relaxed">
-                We reject disposable campaigns. At 8ARCH, we treat every brand, founder, and cultural movement as a living structure—combining public relations, talent architecture, spatial design, and sensory storytelling into an unmistakable signature.
+               
+            We produce compelling photography, video and visual content that communicates the character and value of your brand. Brand Strategy & Creative
+            Direction We help shape how your brand looks, communicates and connects with its audience. Marketing & Campaign Development 
+            We develop creative marketing approaches and campaigns that bring your brand closer to the people who matter. Digital & Social Media Marketing 
+            We help businesses build a consistent digital presence and communicate effectively across relevant platforms. Advertising & Brand Communication 
+            We develop advertising concepts and creative communication that help brands capture attention and express their value. Visibility Solutions 
+            We bring creative and marketing disciplines together to strengthen brand presence and recognition.   
               </p>
 
               <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -252,7 +260,7 @@ export const Home: React.FC = () => {
             <div className="lg:col-span-6 reveal reveal-delay-1">
               <div className="relative rounded-2xl overflow-hidden border border-[#2F1B1A]/15 shadow-[0_24px_70px_rgba(47,27,26,0.18)] bg-[#2F1B1A]">
                 <img
-                  src="/images/studio-feature.png"
+                  src="https://res.cloudinary.com/viqvinrs/image/upload/v1796138865/8arc_5.png"
                   alt="8ARCH Studio Materiality & Botanicals"
                   className="w-full aspect-[4/3] object-cover"
                 />
@@ -322,15 +330,18 @@ export const Home: React.FC = () => {
             <div>
               <span className="arch-tag">02 // Core Disciplines</span>
               <h2 className="font-display mt-4 text-[clamp(36px,5.2vw,76px)] leading-[0.95] font-extrabold text-[#2F1B1A]">
-                Six Pillars of Brand
+                Start A Project.
                 <br />
                 <span className="font-serif-editorial italic font-semibold text-[#640017]">
-                  Architecture.
+                  Explore Our Work.
                 </span>
               </h2>
             </div>
             <p className="max-w-[460px] text-[#685952] text-base md:text-lg">
-              Every engagement is custom-engineered across six interconnected practices to turn cultural ambition into permanent brand equity.
+             Your brand has something to say. Make sure people see it. Having a high-quality product or service is only part of building a successful brand. 
+             The way people discover, perceive, and connect with your business matters just as much. 
+             In a world filled with information, attention is valuable. Brands need more than visibility; they need the right message, 
+             the right presentation, and a clear sense of direction.
             </p>
           </div>
 
@@ -343,7 +354,7 @@ export const Home: React.FC = () => {
               >
                 <div className="relative aspect-[16/10] overflow-hidden bg-[#2F1B1A]">
                   <img
-                    src={srv.image}
+                    src="src={srv.image}"
                     alt={srv.title}
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -406,9 +417,9 @@ export const Home: React.FC = () => {
             <div>
               <span className="arch-tag light">03 // Selected Archive</span>
               <h2 className="font-display mt-4 text-[clamp(36px,5.4vw,80px)] leading-[0.95] font-extrabold text-[#EFEFC9]">
-                Monographs &amp;{' '}
+                Creative  &amp;{' '}
                 <span className="font-serif-editorial italic font-semibold text-[#5A5E27]">
-                  Commissions.
+                  Visual Production.
                 </span>
               </h2>
             </div>
@@ -447,7 +458,7 @@ export const Home: React.FC = () => {
                     />
 
                     {/* Top Meta Bar */}
-                    <div className="absolute top-5 inset-x-5 flex items-center justify-between gap-3 z-10">
+                    <div className="absolute top-5 inset-x-5 flex items-center justify-between gap-3 z-10">      
                       <span className="px-3.5 py-1.5 rounded-full bg-[#1E1110]/80 backdrop-blur-md border border-[#EFEFC9]/20 text-[11px] font-extrabold uppercase tracking-widest text-[#EFEFC9]">
                         {project.tag}
                       </span>
@@ -477,7 +488,7 @@ export const Home: React.FC = () => {
       </section>
 
       {/* ── AI Visual Lookbook Strip ── */}
-      <section className="overflow-hidden py-3 bg-[#1E1110] border-t border-b border-[#EFEFC9]/10">
+     <section className="overflow-hidden py-3 bg-[#1E1110] border-t border-b border-[#EFEFC9]/10">
         <div className="flex w-max gap-3 animate-ticker">
           {[0, 1].map((dup) => (
             <React.Fragment key={dup}>

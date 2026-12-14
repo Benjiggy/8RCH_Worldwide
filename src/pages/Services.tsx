@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 import { Lightbox } from '../components/Lightbox';
+import { MEDIA } from '../config/media';
 import {
   CLIENT_NAMES,
   DETAILED_SERVICES,
@@ -25,7 +26,7 @@ export const Services: React.FC = () => {
           <div className="lg:col-span-7 reveal">
             <span className="arch-tag light">Disciplines &amp; Archive</span>
             <h1 className="font-display mt-5 text-[clamp(40px,6vw,86px)] leading-[0.95] font-extrabold text-[#EFEFC9]">
-              Architecting Brands That{' '}
+              Our Services {' '}
               <span className="font-serif-editorial italic font-semibold text-[#5A5E27]">
                 Command
               </span>{' '}
@@ -38,7 +39,7 @@ export const Services: React.FC = () => {
           <div className="lg:col-span-5 reveal reveal-delay-1">
             <div className="rounded-2xl overflow-hidden border border-[#EFEFC9]/20 shadow-2xl bg-[#1E1110]">
               <img
-                src="/images/hero-2.png"
+                src="https://res.cloudinary.com/viqvinrs/image/upload/v1796140306/8arc_23.jpg"
                 alt="8ARCH Experiential Architecture"
                 className="w-full aspect-[16/10] object-cover"
               />
@@ -51,9 +52,9 @@ export const Services: React.FC = () => {
       <section className="py-[clamp(64px,9vw,120px)] px-[clamp(18px,4vw,54px)] bg-[#EFEFC9]">
         <div className="max-w-[1440px] mx-auto">
           <div className="reveal mb-10">
-            <span className="arch-tag burgundy">01 // Practice Directory</span>
+            <span className="arch-tag burgundy"> Creative & Visual Production </span>
             <h2 className="font-display mt-3 text-[clamp(32px,4.5vw,64px)] font-extrabold text-[#2F1B1A]">
-              Core Capabilities
+              We transform brand ideas into powerful visual experiences. 
             </h2>
           </div>
 

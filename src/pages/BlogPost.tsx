@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
+import { MEDIA } from '../config/media';
 
 export const BlogPost: React.FC = () => {
   return (
@@ -26,7 +27,7 @@ export const BlogPost: React.FC = () => {
         <article className="max-w-[960px] mx-auto">
           <figure className="m-0 mb-12 rounded-2xl overflow-hidden border border-[#2F1B1A]/15 shadow-xl">
             <img
-              src="/images/blog-cover.png"
+              src={MEDIA.blogCover}
               alt="8ARCH Academy Symposium Auditorium"
               className="w-full max-h-[540px] object-cover"
             />
@@ -53,7 +54,7 @@ export const BlogPost: React.FC = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 my-10">
               <figure className="m-0 rounded-xl overflow-hidden border border-[#2F1B1A]/15 bg-[#E5E5BC]">
                 <img
-                  src="/images/team-1.png"
+                  src={MEDIA.team1}
                   alt="Amara Okafor-Vance"
                   className="w-full aspect-[3/4] object-cover"
                 />
@@ -63,7 +64,7 @@ export const BlogPost: React.FC = () => {
               </figure>
               <figure className="m-0 rounded-xl overflow-hidden border border-[#2F1B1A]/15 bg-[#E5E5BC]">
                 <img
-                  src="/images/team-2.png"
+                  src={MEDIA.team2}
                   alt="Julian Mensah"
                   className="w-full aspect-[3/4] object-cover"
                 />

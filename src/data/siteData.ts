@@ -1,7 +1,9 @@
+import { MEDIA } from '../config/media';
+
 export const HERO_SLIDES = [
-  '/images/hero-1.png',
-  '/images/hero-2.png',
-  '/images/hero-3.png',
+  MEDIA.hero1,
+  MEDIA.hero2,
+  MEDIA.hero3,
 ];
 
 export const HOME_SERVICES = [
@@ -10,42 +12,42 @@ export const HOME_SERVICES = [
     title: 'Cultural Curation & Influencer Architecture',
     description:
       'Intentional tastemaker sourcing, creator alignment, and high-impact campaign orchestration designed for lasting cultural resonance.',
-    image: '/images/service-1.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140307/8arc_16.jpg",
   },
   {
     num: '02',
     title: 'Global Public Relations & Narrative Design',
     description:
       'Editorial strategy, international press narratives, and reputation architecture for brands that command the room.',
-    image: '/images/service-2.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140305/8arc_32.jpg",
   },
   {
     num: '03',
     title: 'Brand Identity & Visual Systems',
     description:
       'Bespoke positioning, sensory identity direction, and tactile design systems that make your brand impossible to forget.',
-    image: '/images/service-3.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796138870/8arc_1.png",
   },
   {
     num: '04',
     title: 'Talent & Executive Representation',
     description:
       '360-degree career architecture, blue-chip deal negotiation, and cross-continental cultural placement for icons and founders.',
-    image: '/images/service-4.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140308/8arc_13.jpg",
   },
   {
     num: '05',
     title: 'Experiential Architecture & Galas',
     description:
       'Immersive launches, private salons, architectural pavilions, and sensory brand moments crafted to linger in memory.',
-    image: '/images/service-5.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140305/8arc_39.jpg",
   },
   {
     num: '06',
     title: 'Digital Ecosystems & Cultural Growth',
     description:
       'Full-funnel creative direction, omnichannel storytelling, and audience momentum that converts attention into equity.',
-    image: '/images/service-6.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140308/8arc_12.jpg",
   },
 ];
 
@@ -54,7 +56,7 @@ export const DETAILED_SERVICES = [
     index: '01',
     title: 'Talent & Executive Representation',
     subtitle: 'Matching visionary talent, creators, and executives with global opportunities that build enduring leverage.',
-    image: '/images/service-4.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140305/8arc_37.jpg",
     capabilities: [
       'Talent Representation',
       'Tastemaker Sourcing',
@@ -72,7 +74,7 @@ export const DETAILED_SERVICES = [
     index: '02',
     title: 'Global Public Relations',
     subtitle: 'Amplifying your deepest truth and fortifying brand equity across international and regional press.',
-    image: '/images/service-2.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140304/8arc_40.jpg",
     capabilities: [
       'Crisis & Reputation Architecture',
       'Strategic Communications',
@@ -89,7 +91,7 @@ export const DETAILED_SERVICES = [
     index: '03',
     title: 'Brand Identity & Personal Branding',
     subtitle: 'Architectural identity systems that define how modern brands and leaders show up, stand out, and stay ahead.',
-    image: '/images/service-3.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796138864/8arc_6.png",
     capabilities: [
       'Brand Strategy & Positioning',
       'Corporate & Founder Identity',
@@ -107,7 +109,7 @@ export const DETAILED_SERVICES = [
     index: '04',
     title: 'Experiential Architecture & Events',
     subtitle: 'Designing immersive physical worlds, private galas, and cultural moments that bring brands to life.',
-    image: '/images/service-5.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140308/8arc_11.jpg",
     capabilities: [
       'VIP Guest Curation',
       'Spatial & Set Direction',
@@ -124,7 +126,7 @@ export const DETAILED_SERVICES = [
     index: '05',
     title: 'Digital Ecosystems & Growth',
     subtitle: 'Tailored omnichannel strategies to scale cultural visibility, international reach, and commercial revenue.',
-    image: '/images/service-6.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796138870/8arc_1.png",
     capabilities: [
       'Omnichannel Campaign Strategy',
       'Paid Media Amplification',
@@ -174,7 +176,7 @@ export const PROJECTS: ProjectItem[] = [
     cardTitle: 'Sculpting Desire Through Sensory Storytelling',
     description:
       'A cross-continental luxury fragrance and couture campaign built on chiaroscuro aesthetics, red anthurium botanicals, and high-impact editorial syndication.',
-    image: '/images/work-1.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140305/8arc_33.jpg",
     featuredHome: true,
     largeHome: true,
     client: 'Maison Velours Paris',
@@ -199,7 +201,7 @@ export const PROJECTS: ProjectItem[] = [
       { value: '620K', label: 'campaign film views' },
       { value: '48', label: 'international press features' },
     ],
-    gallery: ['/images/work-1.png', '/images/studio-feature.png'],
+    gallery: [MEDIA.work1, MEDIA.studioFeature],
     pressPhases: [
       {
         phaseTitle: 'Global Unveiling',
@@ -237,7 +239,7 @@ export const PROJECTS: ProjectItem[] = [
     cardTitle: 'Monumental Space as Brand Language',
     description:
       'An architectural pavilion in travertine cream and oxidized olive bronze designed to host three days of cultural dialogues and brand exhibitions.',
-    image: '/images/work-2.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140308/8arc_13.jpg",
     featuredHome: true,
     client: 'Aurelia Architectural Collective',
     sector: 'Architecture, Luxury Design & Culture',
@@ -259,7 +261,7 @@ export const PROJECTS: ProjectItem[] = [
       { value: '450+', label: 'VIP architects & collectors' },
       { value: '64', label: 'global design publications' },
     ],
-    gallery: ['/images/work-2.png', '/images/hero-2.png'],
+    gallery: [MEDIA.work2, MEDIA.hero2],
   },
   {
     slug: 'project-kora-cinema',
@@ -270,7 +272,7 @@ export const PROJECTS: ProjectItem[] = [
     cardTitle: 'Celebrating New Wave Cinema & Sound',
     description:
       'Curating the press narrative, red-carpet architecture, and director spotlights for West Africa’s premier independent cinema showcase.',
-    image: '/images/work-3.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140307/8arc_17.jpg",
     featuredHome: true,
     client: 'Kora & Kin Film Foundation',
     sector: 'Cinema, Arts & Entertainment',
@@ -291,7 +293,7 @@ export const PROJECTS: ProjectItem[] = [
       { value: '100%', label: 'screening capacity' },
       { value: '55+', label: 'international film reviews' },
     ],
-    gallery: ['/images/work-3.png', '/images/hero-3.png'],
+    gallery: [MEDIA.work3, MEDIA.hero3],
   },
   {
     slug: 'project-sovereign-atelier',
@@ -302,7 +304,7 @@ export const PROJECTS: ProjectItem[] = [
     cardTitle: 'Where Capital Meets Cultural Patronage',
     description:
       'Executive positioning, visual identity, and private summit curation for a pioneering private equity and art patronage house.',
-    image: '/images/work-4.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140306/8arc_31.jpg",
     featuredHome: true,
     client: 'Sovereign Atelier Partners',
     sector: 'Private Equity, Art & Philanthropy',
@@ -323,7 +325,7 @@ export const PROJECTS: ProjectItem[] = [
       { value: '180', label: 'global principals hosted' },
       { value: '32', label: 'financial press profiles' },
     ],
-    gallery: ['/images/work-4.png', '/images/service-4.png'],
+    gallery: [MEDIA.work4, MEDIA.service4],
   },
   {
     slug: 'project-botanica-obscura',
@@ -334,7 +336,7 @@ export const PROJECTS: ProjectItem[] = [
     cardTitle: 'Living Flora as Sculptural Medium',
     description:
       'An immersive nocturnal botanical exhibition pairing rare red anthuriums and moss monoliths with spatial sound and digital storytelling.',
-    image: '/images/work-5.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796138866/8arc_10.jpg",
     client: 'Studio Botanica Obscura',
     sector: 'Contemporary Art & Experiential Design',
     campaign: 'Exhibition Launch, Creator Capsules & Ticketing Growth',
@@ -353,7 +355,7 @@ export const PROJECTS: ProjectItem[] = [
       { value: '16.4M', label: 'organic social views' },
       { value: 'Sold Out', label: '6-week run' },
     ],
-    gallery: ['/images/work-5.png', '/images/studio-feature.png'],
+    gallery: [MEDIA.work5, MEDIA.studioFeature],
   },
   {
     slug: 'project-vanguard-gala',
@@ -364,7 +366,7 @@ export const PROJECTS: ProjectItem[] = [
     cardTitle: 'The Annual Honors for Cultural Architects',
     description:
       'Full-scale talent curation, red-carpet direction, and global broadcast PR for the Vanguard 100 Honors.',
-    image: '/images/work-6.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140307/8arc_16.jpg",
     client: 'Vanguard Cultural Foundation',
     sector: 'Entertainment, Fashion & Media',
     campaign: 'Gala Production, VIP Curation & Live Media Studio',
@@ -383,7 +385,7 @@ export const PROJECTS: ProjectItem[] = [
       { value: '100', label: 'cultural icons honored' },
       { value: '#1', label: 'cultural night of the year' },
     ],
-    gallery: ['/images/work-6.png', '/images/hero-1.png'],
+    gallery: [MEDIA.work6, MEDIA.hero1],
   },
 ];
 
@@ -414,61 +416,61 @@ export const MEDIA_PARTNERS = [
 ];
 
 export const PHOTO_SHOWCASE = [
-  '/images/hero-1.png',
-  '/images/work-1.png',
-  '/images/service-1.png',
-  '/images/work-2.png',
-  '/images/studio-feature.png',
-  '/images/service-5.png',
-  '/images/work-3.png',
-  '/images/work-5.png',
-  '/images/hero-3.png',
-  '/images/work-6.png',
+  "https://res.cloudinary.com/viqvinrs/image/upload/v1796140306/8arc_27.jpg",
+  "https://res.cloudinary.com/viqvinrs/image/upload/v1796138865/8arc_8.jpg",
+  "https://res.cloudinary.com/viqvinrs/image/upload/v1796140306/8arc_25.jpg",
+  "https://res.cloudinary.com/viqvinrs/image/upload/v1796140308/8arc_15.jpg",
+  "https://res.cloudinary.com/viqvinrs/image/upload/v1796140304/8arc_40.jpg",
+  "https://res.cloudinary.com/viqvinrs/image/upload/v1796138865/8arc_5.png",
+  "https://res.cloudinary.com/viqvinrs/image/upload/v1796138868/8arc_9.png",
+  "https://res.cloudinary.com/viqvinrs/image/upload/v1796140305/8arc_35.jpg",
+  "https://res.cloudinary.com/viqvinrs/image/upload/v1796140307/8arc_17.jpg",
+  "https://res.cloudinary.com/viqvinrs/image/upload/v1796140308/8arc_11.jpg",
 ];
 
 export const GALLERY_CATEGORIES: Record<string, { label: string; images: string[] }> = {
   'brand-architecture': {
     label: 'Brand Architecture',
     images: [
-      '/images/studio-feature.png',
-      '/images/service-3.png',
-      '/images/work-1.png',
-      '/images/service-6.png',
-      '/images/work-4.png',
-      '/images/service-2.png',
+      "https://res.cloudinary.com/viqvinrs/image/upload/v1796138867/8arc_4.png",
+      "https://res.cloudinary.com/viqvinrs/image/upload/v1796140305/8arc_35.jpg",
+      "https://res.cloudinary.com/viqvinrs/image/upload/v1796140305/8arc_32.jpg",
+      "https://res.cloudinary.com/viqvinrs/image/upload/v1796140305/8arc_34.jpg",
+      "https://res.cloudinary.com/viqvinrs/image/upload/v1796140305/8arc_39.jpg",
+      "https://res.cloudinary.com/viqvinrs/image/upload/v1796138568/file_00000000e3e081f48b31ef47ce55bd50_9.png",
     ],
   },
   'experiential-galas': {
     label: 'Experiential & Galas',
     images: [
-      '/images/hero-2.png',
-      '/images/service-5.png',
-      '/images/work-2.png',
-      '/images/work-6.png',
-      '/images/work-3.png',
-      '/images/work-5.png',
+      MEDIA.hero2,
+      MEDIA.service5,
+      MEDIA.work2,
+      MEDIA.work6,
+      MEDIA.work3,
+      MEDIA.work5,
     ],
   },
   'editorial-campaigns': {
     label: 'Editorial & Talent',
     images: [
-      '/images/hero-1.png',
-      '/images/hero-3.png',
-      '/images/service-1.png',
-      '/images/service-4.png',
-      '/images/team-1.png',
-      '/images/team-3.png',
+      MEDIA.hero1,
+      MEDIA.hero3,
+      MEDIA.service1,
+      MEDIA.service4,
+      MEDIA.team1,
+      MEDIA.team3,
     ],
   },
   '8arch-atelier': {
     label: 'Inside 8ARCH Atelier',
     images: [
-      '/images/team-4.png',
-      '/images/studio-feature.png',
-      '/images/team-1.png',
-      '/images/team-2.png',
-      '/images/team-3.png',
-      '/images/blog-cover.png',
+      MEDIA.team4,
+      MEDIA.studioFeature,
+      MEDIA.team1,
+      MEDIA.team2,
+      MEDIA.team3,
+      MEDIA.blogCover,
     ],
   },
 };
@@ -477,22 +479,22 @@ export const STAFF_MEMBERS = [
   {
     name: 'Amara Okafor-Vance',
     role: 'Founder & Chief Brand Architect',
-    image: '/images/team-1.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140305/8arc_36.jpg",
   },
   {
     name: 'Julian Mensah',
     role: 'Head of Cultural Strategy & Global PR',
-    image: '/images/team-2.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140306/8arc_23.jpg",
   },
   {
     name: 'Zainab Al-Mansoor',
     role: 'Executive Director, Experiential Architecture',
-    image: '/images/team-3.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140306/8arc_24.jpg",
   },
   {
     name: 'The 8ARCH Design & Strategy Table',
     role: 'Lagos · London · Paris Collective',
-    image: '/images/team-4.png',
+    image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140306/8arc_29.jpg",
   },
 ];
 
