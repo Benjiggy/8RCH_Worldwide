@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 
@@ -6,33 +6,33 @@ export const Blog: React.FC = () => {
   const articles = [
     {
       slug: '/blog-tgm-academy-first-cohort',
-      tag: '8ARCH Academy · Monograph 01',
+      tag: '8ARCH Academy Â· Monograph 01',
       date: 'Autumn 2026',
       title:
         '8ARCH Academy Launches Inaugural Fellowship to Certify 10,000 Cultural & Talent Architects By 2030',
       excerpt:
         'Uniting global brand strategists, film directors, and executive agents to formalize the business of creative representation across Africa and the diaspora.',
-      image: '/images/blog-cover.png',
+      image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796138865/8arc_8.jpg",
     },
     {
       slug: '/project-maison-velours',
-      tag: 'Sensory Direction · Monograph 02',
+      tag: 'Sensory Direction Â· Monograph 02',
       date: 'Autumn 2026',
       title:
         'Chiaroscuro & Velour: Why Tactile Scenography Is Replacing Traditional Digital PR',
       excerpt:
         'Inside our Paris and Lagos olfactory salons for Maison Velours, exploring how physical architecture drives exponential earned media.',
-      image: '/images/work-1.png',
+      image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796138865/8arc_3.png"
     },
     {
       slug: '/project-aurelia-pavilion',
-      tag: 'Spatial Strategy · Monograph 03',
+      tag: 'Spatial Strategy Â· Monograph 03',
       date: 'Summer 2026',
       title:
         'Designing Temporary Monuments: Lessons from the Aurelia Travertine Pavilion in Milan',
       excerpt:
         'How interlocking arches in warm cream stone and oxidized olive bronze became the most photographed cultural forum of the season.',
-      image: '/images/work-2.png',
+      image: "https://res.cloudinary.com/viqvinrs/image/upload/v1796140306/8arc_25.jpg",
     },
   ];
 
@@ -40,16 +40,18 @@ export const Blog: React.FC = () => {
     <>
       <section className="py-[clamp(64px,9vw,128px)] px-[clamp(18px,4vw,54px)] bg-[#2F1B1A] text-[#EFEFC9] border-b border-[#EFEFC9]/12">
         <div className="max-w-[1440px] mx-auto reveal">
-          <span className="arch-tag light">The 8ARCH Journal</span>
+          <span className="arch-tag light"> Portfolio </span>
           <h1 className="font-display mt-5 max-w-[1000px] text-[clamp(42px,6.2vw,88px)] leading-[0.95] font-extrabold text-[#EFEFC9]">
-            Monographs on Culture,{' '}
+            Our portfolio highlights{' '}
             <span className="font-serif-editorial italic font-semibold text-[#5A5E27]">
-              Space
+              the Creative
             </span>{' '}
-            &amp; Reputation.
+            &amp; Thinking.
           </h1>
           <p className="mt-6 max-w-[680px] text-[#EFEFC9]/75 text-lg">
-            Dispatches, press releases, and strategic essays from our desks in Lagos, London, and Paris.
+          we visualize production, and strategic execution behind the work we do.
+          From commercial photography to brand campaigns and visual storytelling, 
+          we approach every project with an understanding of its purpose and audience. 
           </p>
         </div>
       </section>

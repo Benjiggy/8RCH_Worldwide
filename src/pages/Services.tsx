@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 import { Lightbox } from '../components/Lightbox';
@@ -19,26 +19,26 @@ export const Services: React.FC = () => {
 
   return (
     <>
-      {/* ── Architectural Hero ── */}
+      {/* â”€â”€ Architectural Hero â”€â”€ */}
       <section className="relative overflow-hidden bg-[#2F1B1A] text-[#EFEFC9] py-[clamp(64px,9vw,128px)] px-[clamp(18px,4vw,54px)] border-b border-[#EFEFC9]/12">
         <div className="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 reveal">
             <span className="arch-tag light">Disciplines &amp; Archive</span>
             <h1 className="font-display mt-5 text-[clamp(40px,6vw,86px)] leading-[0.95] font-extrabold text-[#EFEFC9]">
-              Architecting Brands That{' '}
+              Our Services {' '}
               <span className="font-serif-editorial italic font-semibold text-[#5A5E27]">
                 Command
               </span>{' '}
               Culture.
             </h1>
             <p className="mt-6 max-w-[640px] text-[#EFEFC9]/80 text-lg leading-relaxed">
-              We merge strategic rigor with sensory flair across five core practices—moving founders, luxury houses, and institutions from ambition to global cultural sovereignty.
+              We merge strategic rigor with sensory flair across five core practicesâ€”moving founders, luxury houses, and institutions from ambition to global cultural sovereignty.
             </p>
           </div>
           <div className="lg:col-span-5 reveal reveal-delay-1">
             <div className="rounded-2xl overflow-hidden border border-[#EFEFC9]/20 shadow-2xl bg-[#1E1110]">
               <img
-                src="/images/hero-2.png"
+                src="https://res.cloudinary.com/viqvinrs/image/upload/v1796140306/8arc_23.jpg"
                 alt="8ARCH Experiential Architecture"
                 className="w-full aspect-[16/10] object-cover"
               />
@@ -47,13 +47,13 @@ export const Services: React.FC = () => {
         </div>
       </section>
 
-      {/* ── Five Integrated Practices Stack ── */}
+      {/* â”€â”€ Five Integrated Practices Stack â”€â”€ */}
       <section className="py-[clamp(64px,9vw,120px)] px-[clamp(18px,4vw,54px)] bg-[#EFEFC9]">
         <div className="max-w-[1440px] mx-auto">
           <div className="reveal mb-10">
-            <span className="arch-tag burgundy">01 // Practice Directory</span>
+            <span className="arch-tag burgundy"> Creative & Visual Production </span>
             <h2 className="font-display mt-3 text-[clamp(32px,4.5vw,64px)] font-extrabold text-[#2F1B1A]">
-              Core Capabilities
+              We transform brand ideas into powerful visual experiences. 
             </h2>
           </div>
 
@@ -111,7 +111,7 @@ export const Services: React.FC = () => {
         </div>
       </section>
 
-      {/* ── Complete Commission Archive (Projects) ── */}
+      {/* â”€â”€ Complete Commission Archive (Projects) â”€â”€ */}
       <section
         id="work"
         className="py-[clamp(64px,9vw,120px)] px-[clamp(18px,4vw,54px)] bg-[#2F1B1A] text-[#EFEFC9] scroll-mt-24"
@@ -161,7 +161,7 @@ export const Services: React.FC = () => {
 
                   <div className="absolute bottom-0 inset-x-0 p-7 z-10">
                     <div className="text-xs font-bold uppercase tracking-widest text-[#5A5E27] mb-1.5">
-                      {proj.location} · {proj.year}
+                      {proj.location} Â· {proj.year}
                     </div>
                     <h3 className="font-display text-2xl md:text-3xl font-extrabold text-[#EFEFC9]">
                       {proj.cardTitle || proj.title}
@@ -177,7 +177,7 @@ export const Services: React.FC = () => {
         </div>
       </section>
 
-      {/* ── Curated AI Exhibition Gallery ── */}
+      {/* â”€â”€ Curated AI Exhibition Gallery â”€â”€ */}
       <section className="py-[clamp(64px,9vw,120px)] px-[clamp(18px,4vw,54px)] bg-[#EFEFC9]">
         <div className="max-w-[1440px] mx-auto">
           <div className="reveal flex flex-col md:flex-row md:items-end justify-between gap-6">
@@ -239,7 +239,7 @@ export const Services: React.FC = () => {
         onClose={() => setLightboxIdx(null)}
       />
 
-      {/* ── Editorial Media & Cultural Syndicate Sliders ── */}
+      {/* â”€â”€ Editorial Media & Cultural Syndicate Sliders â”€â”€ */}
       <section className="py-16 px-[clamp(18px,4vw,54px)] bg-[#E5E5BC] border-t border-[#2F1B1A]/12">
         <div className="max-w-[1440px] mx-auto space-y-10">
           <div>
@@ -288,7 +288,7 @@ export const Services: React.FC = () => {
         </div>
       </section>
 
-      {/* ── Visual Strip ── */}
+      {/* â”€â”€ Visual Strip â”€â”€ */}
       <section className="overflow-hidden py-3 bg-[#1E1110]">
         <div className="flex w-max gap-3 animate-ticker">
           {[0, 1].map((dup) => (
