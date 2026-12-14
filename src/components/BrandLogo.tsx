@@ -1,4 +1,5 @@
 import React from 'react';
+import { MEDIA } from '../config/media';
 
 interface BrandLogoProps {
   variant?: 'nav' | 'footer';
@@ -18,7 +19,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({ variant = 'nav', className
         }`}
       >
         <img
-          src="/8arch-logo-clean.png"
+          src={MEDIA.logo}
           alt="8ARCH Worldwide Brand Expression"
           className="w-full h-full object-contain"
         />
